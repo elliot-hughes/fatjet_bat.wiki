@@ -1,5 +1,5 @@
 = Install BAT =
-Before using this code, you need to install BAT:
+Before using this code, you need to install the [https://bat.mpp.mpg.de/?page=home Bayesian Analysis Toolkit (BAT)]:
 # [https://bat.mpp.mpg.de/?page=download Download] the latest BAT release.
 # Install BAT, following the instructions in [https://bat.mpp.mpg.de/docs/BAT-intro.pdf their introductory guide (PDF)].
 
