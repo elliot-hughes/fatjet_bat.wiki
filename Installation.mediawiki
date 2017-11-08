@@ -1,0 +1,7 @@
+= Install BAT =
+Before using this code, you need to install BAT:
+# [https://bat.mpp.mpg.de/?page=download Download] the latest BAT release.
+# Install BAT, following the instructions in [https://bat.mpp.mpg.de/docs/BAT-intro.pdf their introductory guide (PDF)].
+
+= Install fatjet BAT =
+Once you have BAT installed and have set up the necessary environmental variables, you can compile the fatjet BAT code by running <code>make</code> and then run it with <code>./runfatjetModel</code>.
